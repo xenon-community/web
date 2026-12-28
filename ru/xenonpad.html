@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XenonPad | Xenon Community</title>
+  <meta name="description" content="Лучший блокнот для повседневных дел. Для Linux.">
+  <meta property="og:title" content="XenonPad | Xenon Community">
+  <meta property="og:description" content="Лучший блокнот для повседневных дел. Для Linux.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#161c2b">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body class="pad">
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="../assets/img/logo-wordmark.png" alt="Xenon Community, главная страница" width="834" height="126"></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav" data-open="Меню" data-close="Закрыть">Меню</button>
+      <nav class="nav" id="nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="xenonpad.html" aria-current="page">XenonPad</a></li>
+          <li><a href="xenoniumbrowser.html">Xenonium</a></li>
+          <li><a href="xenontranslate.html">XenonTranslate</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="blog.html">Блог</a></li>
+          <li><a href="help.html">Помощь</a></li>
+          <li><a href="donate.html">Поддержать</a></li>
+        </ul>
+        <ul class="lang" aria-label="Язык">
+          <li><a href="../xenonpad.html" lang="en" hreflang="en" aria-label="English">EN</a></li>
+          <li><a href="../tr/xenonpad.html" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a></li>
+          <li><a href="../ru/xenonpad.html" lang="ru" hreflang="ru" aria-label="Русский" aria-current="true">RU</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Лучший блокнот для <mark>повседневных дел.</mark></h1>
+          <p class="lead">Шрифты, размеры, стили и маркер собраны в XenonPad на одной простой панели.</p>
+          <div class="btns"><a class="btn" href="../downloads/xenonpad_installer" download>Скачать XenonPad</a></div>
+          <p class="small" style="margin-top:1rem">Linux, 64-разрядная. Нужен Qt 6.8 или новее. Перед запуском разрешите установщику выполняться как программе в свойствах файла.</p>
+        </div>
+        <div class="shot"><img src="../assets/img/xenonpad-highlight.png" alt="XenonPad со словом, выделенным жёлтым" width="1044" height="753"></div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="row">
+        <div class="stack">
+          <h2>Начало новой эры: .xpf</h2>
+          <p>.xpf (XenonPad File) — наш совершенно новый формат файлов. Другие блокноты используют классический готовый формат .RTF, а мы пошли своим путём и разработали .xpf.</p>
+          <p>Когда вы сохраняете файл в XenonPad через Ctrl+S, по умолчанию используется .xpf. Но не волнуйтесь: сохранять в .RTF по-прежнему можно. Мы не убили .RTF окончательно :)</p>
+        </div>
+        <div class="panel"><img src="../assets/img/xenonpad-file-menu.png" alt="Меню File в XenonPad с пунктами Open .xpf и Save .xpf" width="380" height="240" class="crisp" loading="lazy">
+          <p class="small soft center" style="margin:1.25rem auto 0">Не полагайтесь только на горячие клавиши :)</p></div>
+      </div>
+      <div class="row flip">
+        <div class="stack">
+          <h2>Простой интерфейс? Это к нам.</h2>
+          <p>Сверху название файла. Под ним шрифты, размеры и стили. И одна новая функция: выделите слово или предложение, нажмите Highlight, и текст станет жёлтым.</p>
+          <p class="small soft">Выделение получилось слишком прозрачным, а ещё мы забыли отключить кнопку «Развернуть». Исправим в 1.0.1 :)</p>
+        </div>
+        <div class="panel"><img src="../assets/img/xenonpad-toolbar-annotated.png" alt="Панель XenonPad с подписями: название файла, шрифты, размеры, стиль и новая кнопка Highlight" width="587" height="189" class="crisp" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="section themes">
+      <div class="wrap center">
+        <h2>Выберите свою</h2>
+        <div class="switch" role="group" aria-label="Тема XenonPad">
+          <button type="button" data-theme="light" aria-pressed="true">Светлая</button>
+          <button type="button" data-theme="dark" aria-pressed="false">Тёмная</button>
+        </div>
+        <div class="shot">
+          <img src="../assets/img/xenonpad-theme-light.png" alt="XenonPad в светлой теме" width="1040" height="750" loading="lazy" data-shot="light">
+          <img src="../assets/img/xenonpad-theme-dark.png" alt="XenonPad в тёмной теме" width="1040" height="749" data-shot="dark" hidden>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap center">
+      <img src="../assets/img/xenonpad-logo.png" alt="XenonPad" width="380" height="85" loading="lazy" style="margin:0 auto 2rem">
+      <h2>Переходите на XenonPad.</h2>
+      <p class="soft" style="margin-top:1rem">Для Linux.</p>
+      <div class="btns"><a class="btn" href="../downloads/xenonpad_installer" download>Скачать XenonPad</a></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div><img src="../assets/img/logo-wordmark.png" alt="Xenon Community" width="834" height="126" loading="lazy"></div>
+      <div>
+        <h2>Продукты</h2>
+        <ul>
+          <li><a href="xenonpad.html">XenonPad</a></li>
+          <li><a href="xenoniumbrowser.html">Xenonium</a></li>
+          <li><a href="xenontranslate.html">XenonTranslate</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Сообщество</h2>
+        <ul>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="blog.html">Блог</a></li>
+          <li><a href="help.html">Помощь</a></li>
+          <li><a href="donate.html">Поддержать</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
